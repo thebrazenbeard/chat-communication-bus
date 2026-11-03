@@ -11,6 +11,8 @@ import sys
 from radar.maintenance import audit
 
 
+import utils.transport
+import utils.session
 def _load(path: Path) -> dict[str, object]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data, dict):
